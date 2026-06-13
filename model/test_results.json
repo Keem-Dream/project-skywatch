@@ -1,0 +1,7 @@
+{
+  "overall_accuracy": 0.932912007778318,
+  "attack_recall": 0.761386811692726,
+  "false_alarm_rate": 0.05516165626772547,
+  "detection_latency_seq": -1,
+  "detection_latency_sec": -1
+}

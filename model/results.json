@@ -1,0 +1,17 @@
+{
+  "best_val_acc": 0.9471131563186646,
+  "n_features": 21,
+  "window_size": 30,
+  "device": "mps",
+  "trained_at": "2026-06-07T18:46:22.682999",
+  "confusion_matrix": [
+    [
+      3911,
+      228
+    ],
+    [
+      1,
+      190
+    ]
+  ]
+}
